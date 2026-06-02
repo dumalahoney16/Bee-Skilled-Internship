@@ -1,0 +1,82 @@
+[
+  {
+    "id": 1,
+    "title": "Getting Started with React 19",
+    "excerpt": "React 19 brings exciting new features like the compiler, improved server components, and better hooks. Let's explore what changed and how to migrate.",
+    "author": "Alice Chen",
+    "date": "2026-05-20",
+    "category": "React",
+    "readTime": 5,
+    "image": "https://images.unsplash.com/photo-1633356122544-f134324a6cee?w=600&q=80"
+  },
+  {
+    "id": 2,
+    "title": "Mastering CSS Grid Layout",
+    "excerpt": "CSS Grid is one of the most powerful layout tools available in modern browsers. This guide walks through practical patterns you'll actually use in production.",
+    "author": "Bob Martinez",
+    "date": "2026-05-15",
+    "category": "CSS",
+    "readTime": 7,
+    "image": "https://images.unsplash.com/photo-1507721999472-8ed4421c4af2?w=600&q=80"
+  },
+  {
+    "id": 3,
+    "title": "TypeScript Tips for Everyday Dev",
+    "excerpt": "Stop fighting TypeScript and start leveraging it. These practical tips will help you write safer, more expressive code without the boilerplate overhead.",
+    "author": "Clara Lee",
+    "date": "2026-05-10",
+    "category": "TypeScript",
+    "readTime": 6,
+    "image": "https://images.unsplash.com/photo-1516116216624-53e697fedbea?w=600&q=80"
+  },
+  {
+    "id": 4,
+    "title": "Building REST APIs with Node.js",
+    "excerpt": "A step-by-step guide to building production-ready REST APIs using Node.js and Express, covering auth, validation, error handling, and testing.",
+    "author": "David Kim",
+    "date": "2026-05-05",
+    "category": "Node.js",
+    "readTime": 10,
+    "image": "https://images.unsplash.com/photo-1558494949-ef010cbdcc31?w=600&q=80"
+  },
+  {
+    "id": 5,
+    "title": "State Management in 2026",
+    "excerpt": "From Redux to Zustand to React's own Context API — let's compare the state management landscape and figure out which solution fits which use case.",
+    "author": "Alice Chen",
+    "date": "2026-04-28",
+    "category": "React",
+    "readTime": 8,
+    "image": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?w=600&q=80"
+  },
+  {
+    "id": 6,
+    "title": "An Introduction to Web Accessibility",
+    "excerpt": "Building accessible web applications isn't optional — it's the right thing to do. Here's a practical intro to ARIA, semantic HTML, and keyboard navigation.",
+    "author": "Eva Nguyen",
+    "date": "2026-04-20",
+    "category": "CSS",
+    "readTime": 9,
+    "image": "https://images.unsplash.com/photo-1593642632559-0c6d3fc62b89?w=600&q=80"
+  },
+  {
+    "id": 7,
+    "title": "Deploying Apps with Docker",
+    "excerpt": "Containers have changed how we ship software. Learn how to Dockerize a Node.js app, write a Compose file, and push to a container registry.",
+    "author": "Frank Osei",
+    "date": "2026-04-14",
+    "category": "Node.js",
+    "readTime": 11,
+    "image": "https://images.unsplash.com/photo-1605745341112-85968b19335b?w=600&q=80"
+  },
+  {
+    "id": 8,
+    "title": "Advanced TypeScript Generics",
+    "excerpt": "Generic types unlock a whole new level of type safety. We'll dig into conditional types, mapped types, and template literal types with real-world examples.",
+    "author": "Clara Lee",
+    "date": "2026-04-07",
+    "category": "TypeScript",
+    "readTime": 12,
+    "image": "https://images.unsplash.com/photo-1510915361894-db8b60106cb1?w=600&q=80"
+  }
+]

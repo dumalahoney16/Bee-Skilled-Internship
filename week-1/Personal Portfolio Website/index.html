@@ -1,0 +1,355 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Dumala Honey - Portfolio</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+</head>
+<body>
+
+  <!-- Navigation -->
+  <header class="navbar">
+    <div class="container nav-inner">
+      <a href="#" class="logo">Dumala Honey</a>
+      <nav>
+        <ul class="nav-links">
+          <li><a href="#about">About</a></li>
+          <li><a href="#education">Education</a></li>
+          <li><a href="#projects">Projects</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+      <button class="hamburger" aria-label="Toggle menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <!-- Hero -->
+  <section class="hero">
+    <div class="container hero-content">
+      <div class="hero-text">
+        <p class="hero-greeting">Hi, I'm</p>
+        <h1 class="hero-name">Dumala Honey</h1>
+        <h2 class="hero-role">B.Tech Student &amp; Aspiring Developer</h2>
+        <p class="hero-desc">I build clean, accessible, and performant web experiences that people love to use.</p>
+        <div class="hero-actions">
+          <a href="#projects" class="btn btn-primary">View My Work</a>
+          <a href="#contact" class="btn btn-outline">Get In Touch</a>
+        </div>
+      </div>
+      <div class="hero-avatar" aria-hidden="true">
+        <div class="avatar-circle">DH</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- About -->
+  <section id="about" class="section">
+    <div class="container">
+      <h2 class="section-title">About Me</h2>
+      <div class="about-grid">
+        <div class="about-text">
+          <p>I'm a passionate full-stack developer with 3+ years of experience crafting digital products. I love turning complex problems into simple, beautiful, and intuitive solutions.</p>
+          <p>When I'm not coding, you'll find me hiking, reading about emerging tech, or experimenting with new design tools. I believe great software is built at the intersection of engineering and empathy.</p>
+          <div class="skills">
+            <h3>Skills &amp; Technologies</h3>
+            <div class="skill-tags">
+              <span class="tag">HTML &amp; CSS</span>
+              <span class="tag">JavaScript</span>
+              <span class="tag">React</span>
+              <span class="tag">Node.js</span>
+              <span class="tag">Python</span>
+              <span class="tag">PostgreSQL</span>
+              <span class="tag">Git</span>
+              <span class="tag">Figma</span>
+              <span class="tag">REST APIs</span>
+              <span class="tag">Docker</span>
+            </div>
+          </div>
+        </div>
+        <div class="about-stats">
+          <div class="stat-card">
+            <span class="stat-number">3+</span>
+            <span class="stat-label">Years Experience</span>
+          </div>
+          <div class="stat-card">
+            <span class="stat-number">20+</span>
+            <span class="stat-label">Projects Completed</span>
+          </div>
+          <div class="stat-card">
+            <span class="stat-number">10+</span>
+            <span class="stat-label">Happy Clients</span>
+          </div>
+          <div class="stat-card">
+            <span class="stat-number">5</span>
+            <span class="stat-label">Open Source Contributions</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Education -->
+  <section id="education" class="section section-alt">
+    <div class="container">
+      <h2 class="section-title">Education</h2>
+      <div class="timeline">
+
+        <div class="timeline-item">
+          <div class="timeline-dot"></div>
+          <div class="timeline-card">
+            <div class="timeline-header">
+              <div>
+                <h3 class="timeline-title">B.S. Computer Science</h3>
+                <p class="timeline-org">State University of Technology</p>
+              </div>
+              <span class="timeline-date">2018 – 2022</span>
+            </div>
+            <p class="timeline-desc">Graduated with honors. Focused on software engineering, algorithms, and human-computer interaction. Senior thesis on accessible UI design patterns.</p>
+            <div class="timeline-tags">
+              <span class="tag tag-sm">GPA: 3.8</span>
+              <span class="tag tag-sm">Dean's List</span>
+              <span class="tag tag-sm">CS Honor Society</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="timeline-item">
+          <div class="timeline-dot"></div>
+          <div class="timeline-card">
+            <div class="timeline-header">
+              <div>
+                <h3 class="timeline-title">Full-Stack Web Development Bootcamp</h3>
+                <p class="timeline-org">CodeCraft Academy</p>
+              </div>
+              <span class="timeline-date">2022</span>
+            </div>
+            <p class="timeline-desc">Intensive 16-week program covering modern JavaScript, React, Node.js, and cloud deployment. Built 5 full-stack projects from scratch.</p>
+            <div class="timeline-tags">
+              <span class="tag tag-sm">React</span>
+              <span class="tag tag-sm">Node.js</span>
+              <span class="tag tag-sm">AWS</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="timeline-item">
+          <div class="timeline-dot"></div>
+          <div class="timeline-card">
+            <div class="timeline-header">
+              <div>
+                <h3 class="timeline-title">UX Design Certificate</h3>
+                <p class="timeline-org">Google / Coursera</p>
+              </div>
+              <span class="timeline-date">2023</span>
+            </div>
+            <p class="timeline-desc">Completed Google's professional UX design certificate covering user research, wireframing, prototyping, and usability testing.</p>
+            <div class="timeline-tags">
+              <span class="tag tag-sm">Figma</span>
+              <span class="tag tag-sm">User Research</span>
+              <span class="tag tag-sm">Prototyping</span>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- Projects -->
+  <section id="projects" class="section">
+    <div class="container">
+      <h2 class="section-title">Projects</h2>
+      <div class="projects-grid">
+
+        <article class="project-card">
+          <div class="project-img project-img-1" aria-hidden="true">
+            <span class="project-icon">🛒</span>
+          </div>
+          <div class="project-body">
+            <div class="project-meta">
+              <span class="tag tag-sm">React</span>
+              <span class="tag tag-sm">Node.js</span>
+              <span class="tag tag-sm">MongoDB</span>
+            </div>
+            <h3 class="project-title">ShopEase — E-Commerce Platform</h3>
+            <p class="project-desc">A full-featured online store with product search, cart management, Stripe payments, and an admin dashboard for inventory management.</p>
+            <div class="project-links">
+              <a href="#" class="btn btn-sm btn-primary" aria-label="View ShopEase live demo">Live Demo</a>
+              <a href="#" class="btn btn-sm btn-outline" aria-label="View ShopEase source code">GitHub</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="project-card">
+          <div class="project-img project-img-2" aria-hidden="true">
+            <span class="project-icon">📋</span>
+          </div>
+          <div class="project-body">
+            <div class="project-meta">
+              <span class="tag tag-sm">React</span>
+              <span class="tag tag-sm">Firebase</span>
+              <span class="tag tag-sm">Tailwind</span>
+            </div>
+            <h3 class="project-title">TaskFlow — Project Manager</h3>
+            <p class="project-desc">A Kanban-style project management app with real-time collaboration, drag-and-drop boards, and team notifications via WebSockets.</p>
+            <div class="project-links">
+              <a href="#" class="btn btn-sm btn-primary" aria-label="View TaskFlow live demo">Live Demo</a>
+              <a href="#" class="btn btn-sm btn-outline" aria-label="View TaskFlow source code">GitHub</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="project-card">
+          <div class="project-img project-img-3" aria-hidden="true">
+            <span class="project-icon">🌤️</span>
+          </div>
+          <div class="project-body">
+            <div class="project-meta">
+              <span class="tag tag-sm">JavaScript</span>
+              <span class="tag tag-sm">REST API</span>
+              <span class="tag tag-sm">CSS</span>
+            </div>
+            <h3 class="project-title">WeatherNow — Weather App</h3>
+            <p class="project-desc">A clean weather dashboard that shows current conditions, 7-day forecasts, and interactive maps using the OpenWeatherMap API.</p>
+            <div class="project-links">
+              <a href="#" class="btn btn-sm btn-primary" aria-label="View WeatherNow live demo">Live Demo</a>
+              <a href="#" class="btn btn-sm btn-outline" aria-label="View WeatherNow source code">GitHub</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="project-card">
+          <div class="project-img project-img-4" aria-hidden="true">
+            <span class="project-icon">💬</span>
+          </div>
+          <div class="project-body">
+            <div class="project-meta">
+              <span class="tag tag-sm">Python</span>
+              <span class="tag tag-sm">Flask</span>
+              <span class="tag tag-sm">PostgreSQL</span>
+            </div>
+            <h3 class="project-title">ChatSpace — Messaging App</h3>
+            <p class="project-desc">A real-time chat application with private rooms, file sharing, emoji reactions, and end-to-end message encryption.</p>
+            <div class="project-links">
+              <a href="#" class="btn btn-sm btn-primary" aria-label="View ChatSpace live demo">Live Demo</a>
+              <a href="#" class="btn btn-sm btn-outline" aria-label="View ChatSpace source code">GitHub</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="project-card">
+          <div class="project-img project-img-5" aria-hidden="true">
+            <span class="project-icon">📊</span>
+          </div>
+          <div class="project-body">
+            <div class="project-meta">
+              <span class="tag tag-sm">D3.js</span>
+              <span class="tag tag-sm">Python</span>
+              <span class="tag tag-sm">Pandas</span>
+            </div>
+            <h3 class="project-title">DataViz — Analytics Dashboard</h3>
+            <p class="project-desc">An interactive data visualization dashboard for exploring CSV datasets with charts, filters, and exportable reports.</p>
+            <div class="project-links">
+              <a href="#" class="btn btn-sm btn-primary" aria-label="View DataViz live demo">Live Demo</a>
+              <a href="#" class="btn btn-sm btn-outline" aria-label="View DataViz source code">GitHub</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="project-card">
+          <div class="project-img project-img-6" aria-hidden="true">
+            <span class="project-icon">🎵</span>
+          </div>
+          <div class="project-body">
+            <div class="project-meta">
+              <span class="tag tag-sm">React Native</span>
+              <span class="tag tag-sm">Spotify API</span>
+              <span class="tag tag-sm">Redux</span>
+            </div>
+            <h3 class="project-title">Melodify — Music Discovery</h3>
+            <p class="project-desc">A mobile-first music discovery app that generates personalized playlists based on mood, activity, and listening history.</p>
+            <div class="project-links">
+              <a href="#" class="btn btn-sm btn-primary" aria-label="View Melodify live demo">Live Demo</a>
+              <a href="#" class="btn btn-sm btn-outline" aria-label="View Melodify source code">GitHub</a>
+            </div>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact -->
+  <section id="contact" class="section section-alt">
+    <div class="container">
+      <h2 class="section-title">Get In Touch</h2>
+      <div class="contact-grid">
+
+        <div class="contact-info">
+          <p class="contact-intro">I'm currently open to new opportunities. Whether you have a project in mind, a question, or just want to say hi — my inbox is always open.</p>
+          <ul class="contact-list">
+            <li>
+              <span class="contact-icon" aria-hidden="true">📧</span>
+              <a href="mailto:alex@example.com">alex@example.com</a>
+            </li>
+            <li>
+              <span class="contact-icon" aria-hidden="true">📍</span>
+              <span>San Francisco, CA</span>
+            </li>
+            <li>
+              <span class="contact-icon" aria-hidden="true">💼</span>
+              <a href="#" target="_blank" rel="noopener noreferrer">linkedin.com/in/alexjohnson</a>
+            </li>
+            <li>
+              <span class="contact-icon" aria-hidden="true">🐙</span>
+              <a href="#" target="_blank" rel="noopener noreferrer">github.com/alexjohnson</a>
+            </li>
+          </ul>
+        </div>
+
+        <form class="contact-form" novalidate>
+          <div class="form-group">
+            <label for="name">Name</label>
+            <input type="text" id="name" name="name" placeholder="Your name" required autocomplete="name" />
+          </div>
+          <div class="form-group">
+            <label for="email">Email</label>
+            <input type="email" id="email" name="email" placeholder="your@email.com" required autocomplete="email" />
+          </div>
+          <div class="form-group">
+            <label for="subject">Subject</label>
+            <input type="text" id="subject" name="subject" placeholder="What's this about?" />
+          </div>
+          <div class="form-group">
+            <label for="message">Message</label>
+            <textarea id="message" name="message" rows="5" placeholder="Tell me about your project or idea..." required></textarea>
+          </div>
+          <button type="submit" class="btn btn-primary btn-full">Send Message</button>
+        </form>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container footer-inner">
+      <p>&copy; 2026 Dumala Honey. Built with HTML &amp; CSS.</p>
+      <div class="footer-links">
+        <a href="#about">About</a>
+        <a href="#education">Education</a>
+        <a href="#projects">Projects</a>
+        <a href="#contact">Contact</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="main.js"></script>
+</body>
+</html>
